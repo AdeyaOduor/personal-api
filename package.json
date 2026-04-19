@@ -1,0 +1,29 @@
+{
+  "name": "personal-api",
+  "version": "1.0.0",
+  "description": "Personal API with health and profile endpoints",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node test.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop personal-api",
+    "pm2:restart": "pm2 restart personal-api"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^7.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "pm2": "^5.4.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
