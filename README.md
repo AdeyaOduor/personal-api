@@ -1,3 +1,6 @@
+### to run personal-api
+    - npm ren dev
+
 1. Provision VPS (Digital occean, Linode, or Vultr)
     - Connect to your VPS (Ubuntu 22.04), and Update system via cli:         
           ssh root@YOUR_VPS_IP
